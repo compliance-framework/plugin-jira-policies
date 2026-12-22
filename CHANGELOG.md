@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/compliance-framework/plugin-jira-policies/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-jira-policies/issues/15)) ([0e50c17](https://github.com/compliance-framework/plugin-jira-policies/commit/0e50c1716611c72d89957d7eb4440344df42b400))
+
 ## [0.2.2](https://github.com/compliance-framework/plugin-jira-policies/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
